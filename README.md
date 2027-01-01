@@ -4,7 +4,7 @@
 CTF player and captain of **N4tHunters**.
 
 ## 📌 Pinned Projects
-* **[ctf_writeups](https://github.com/Dio-Dmr/ctf-writeups)** — writeups and solutions from CTF competitions (`PWN CTF 2026`, `idktheCTF`, `0xV01D 2026`).
+* **[ctf-writeups](https://github.com/Dio-Dmr/ctf-writeups)** — writeups and solutions from CTF competitions (`PWN CTF 2026`, `idktheCTF`, `0xV01D 2026`).
 * **[cybersec-labs](https://github.com/Dio-Dmr/cybersec-labs)** — hands-on labs (Nmap, DNS, XSS, Wireshark) and practical notes.
 
 ## 🏆 CTF Results (N4tHunters)
