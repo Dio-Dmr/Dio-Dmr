@@ -5,15 +5,12 @@ CTF player and captain of **N4tHunters** (with [@mistermobius](https://github.co
 
 ## 📌 Pinned Projects
 * **[ctf-writeups](https://github.com/Dio-Dmr/ctf-writeups)** — writeups and solutions from CTF competitions.
-* **[cybersec-labs](https://github.com/Dio-Dmr/cybersec-labs)** — hands-on my labs and practical notes.
+* **[cybersec-labs](https://github.com/Dio-Dmr/cybersec-labs)** — hands-on labs and practical notes.
 
 > Full team history on [N4tHunters](https://ctftime.org/team/460027) · Writeups in [ctf-writeups](https://github.com/Dio-Dmr/ctf-writeups)
 
-## 📜 Certificates
-* **Red Hat System Administration I (RH124 - RHA) — Ver. 10** (40h, Jun 2026) — [Verify on Credly](https://www.credly.com/badges/0af3d479-8937-49cb-8c96-429ccd2f3b36)
-* **0xV01D CTF 2026 Qualifiers** — Certificate ID: `TFE26-D11422471543`
-* **PWN CTF 2026** — Participant (IITU, Almaty)
-* **IC HACK 2026** — Hackathon Participant (KazGASA, Almaty)
+## 🏆 Certificates & Achievements
+You can find my CTF certificates, hackathon awards, and selected cybersecurity courses here: [Certificates](https://github.com/Dio-Dmr/Certificates)
 
 ## 🛠️ Tools & Stack
 * **Security / Analysis:** Nmap, Burp Suite, Wireshark, OpenVPN, Kali Linux
