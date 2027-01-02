@@ -1,9 +1,8 @@
 # Hi, I'm Damir (Dio) 👋
 
 3rd-year Network Security student at **IITU (Almaty, Kazakhstan)** learning Cybersecurity.  
-CTF player and captain of **N4tHunters**.
-
 CTF player and captain of **N4tHunters** (with [@mistermobius](https://github.com/mistermobius)).
+**N4tHunters** --> (https://ctftime.org/team/460027)
 
 ## 📌 Pinned Projects
 * **[ctf-writeups](https://github.com/Dio-Dmr/ctf-writeups)** — writeups and solutions from CTF competitions (`PWN CTF 2026`, `idktheCTF`, `0xV01D 2026`).
