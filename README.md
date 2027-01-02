@@ -1,14 +1,13 @@
-# Hi, I'm Damir (Dio) 👋
+# Hi, I'm Damir (xDio) 👋
 
 3rd-year Network Security student at **IITU (Almaty, Kazakhstan)** learning Cybersecurity.  
 CTF player and captain of **N4tHunters** (with [@mistermobius](https://github.com/mistermobius)).
-**N4tHunters** --> (https://ctftime.org/team/460027)
 
 ## 📌 Pinned Projects
 * **[ctf-writeups](https://github.com/Dio-Dmr/ctf-writeups)** — writeups and solutions from CTF competitions (`PWN CTF 2026`, `idktheCTF`, `0xV01D 2026`).
 * **[cybersec-labs](https://github.com/Dio-Dmr/cybersec-labs)** — hands-on labs (Nmap, DNS, XSS, Wireshark) and practical notes.
 
-## 🏆 CTF Results (N4tHunters)
+## 🏆 CTF Results ([N4tHunters](https://ctftime.org/team/460027))
 | Date | Competition | Result | Highlights |
 | :--- | :--- | :--- | :--- |
 | Dec 2026 | **0xV01D — The Final Exploit 2026 Qualifiers** | `#259 / 1808` (team) | Personal: `#420 / 3536` (`#1` in team) · 17/107 solves · `verify.voidteamjo.com` (`TFE26-D11422471543`) |
